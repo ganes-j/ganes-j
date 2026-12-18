@@ -17,7 +17,13 @@ Most of what's public here answers one question: how do you let agents do real w
 
 ## Things I build for myself
 
-- **Record Record** (private): my vinyl collection run like a product. A box beside the turntable identifies each track and shows the art, tracklist, and credits on the TV. Built on a fork of [schuettc/now-playing](https://github.com/schuettc/now-playing).
+![The vinyl box TV playing Aja: what's spinning, needle down, cover loading, now playing with personnel, up next, side complete, flip to side B](vinyl-box.gif)
+
+![What I built on top of schuettc/now-playing](vinyl-box-flow.png)
+
+- **Record Record** (private): my vinyl collection run like a product.
+  - **Vinyl box.** I forked [schuettc/now-playing](https://github.com/schuettc/now-playing) and rebuilt it around my own records in 45 merged pull requests: a port to a PINE A64+ board, a redesigned TV screen with golden-image tests, side-end and needle-lift detection, performer credits lit for the current track, and deploys that refuse to run mid-record.
+  - **Collection valuator.** Tracks what I paid for each record against Discogs market prices, for collection value and profit or loss over time.
 - **Rendez** (private alpha): AI avatars that negotiate group meetups for friends in a Telegram chat, tested with simulated conversations and a scoring harness.
 
 ## Open source contributions
